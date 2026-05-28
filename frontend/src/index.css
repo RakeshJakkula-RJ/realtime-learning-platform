@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  color: rgb(234, 233, 232);
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+}
+
+.lesson-grid {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.btn {
+  background: #2563eb;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.navbar {
+  background: #111827;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.section-title {
+  margin: 20px 0;
+}
+
+.notification {
+  background: #16a34a;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
